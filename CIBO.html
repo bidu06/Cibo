@@ -1,0 +1,956 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CIBO — Good Food Deserves a Second Chance</title>
+<meta name="description" content="Cibo helps you discover delicious surplus food from local businesses at better prices. Save money, support local and waste less.">
+<meta name="theme-color" content="#F6F5D6">
+<link rel="icon" type="image/png" href="data:image/png;base64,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">
+<style>
+/* ---------- Brand tokens ----------
+   --ivory is sampled from the CIBO logo background (#F6F5D6) so the logo
+   sits seamlessly on the page. --ink is the logo's charcoal. */
+:root{
+  --rose:#EAB0C8;--rose-soft:#f3d3e0;--plum:#6E1E3B;--plum-deep:#321326;--berry:#9a526b;
+  --lime:#C9D863;--lime-soft:#e3eba6;--ivory:#F6F5D6;--ivory-deep:#efedc6;--ink:#25242A;
+  --white:#fffdf6;--muted:#786b70;--line:rgba(110,30,59,.14);
+  --radius:22px;--shadow:0 14px 36px rgba(75,30,48,.09);--shadow-lg:0 30px 70px rgba(50,19,38,.22)
+}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+html{scroll-behavior:smooth;scroll-padding-top:96px}
+body{margin:0;background:var(--ivory);color:var(--ink);font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;line-height:1.5;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+button,input,select{font:inherit;color:inherit}
+button{cursor:pointer}
+img{display:block;max-width:100%}
+h1,h2,h3,p{margin-top:0}
+.wrap{width:min(1160px,calc(100% - 40px));margin:auto}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+:focus-visible{outline:3px solid var(--lime);outline-offset:3px;border-radius:8px}
+
+/* ---------- Logo (one embedded image, reused everywhere) ---------- */
+.logo{display:block;background:var(--ivory) url("data:image/webp;base64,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") center/contain no-repeat;aspect-ratio:247/220}
+
+/* ---------- Buttons ---------- */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:0;border-radius:999px;padding:13px 21px;font-weight:750;font-size:14px;transition:.2s transform,.2s box-shadow,.2s background;white-space:nowrap}
+.btn:hover{transform:translateY(-2px);box-shadow:var(--shadow)}
+.btn-primary{background:var(--plum);color:var(--ivory)}
+.btn-light{border:1px solid rgba(110,30,59,.25);color:var(--plum);background:transparent}
+.btn-lime{background:var(--lime);color:var(--plum)}
+.btn-block{width:100%}
+.btn-sm{padding:9px 15px;font-size:13px}
+.icon-btn{width:42px;height:42px;display:grid;place-items:center;border-radius:50%;border:1px solid var(--line);background:transparent;color:var(--plum);position:relative;transition:.2s}
+.icon-btn:hover{background:var(--white)}
+.icon-btn svg{width:19px;height:19px}
+.badge-dot{position:absolute;top:-3px;right:-3px;min-width:19px;height:19px;padding:0 5px;border-radius:999px;background:var(--lime);color:var(--plum);font-size:10px;font-weight:900;display:grid;place-items:center;border:2px solid var(--ivory)}
+.badge-dot[hidden]{display:none}
+
+/* ---------- Nav (solid logo colour so the logo blends in) ---------- */
+.nav{position:sticky;top:0;z-index:20;background:var(--ivory);border-bottom:1px solid rgba(110,30,59,.1)}
+.nav-inner{height:84px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+.brand .logo{height:66px}
+.links{display:flex;align-items:center;gap:26px;font-size:14px;font-weight:650;color:var(--plum)}
+.links a{position:relative;padding:4px 0}
+.links a:after{content:"";position:absolute;left:0;right:0;bottom:-2px;height:2px;background:var(--lime);transform:scaleX(0);transition:.2s;transform-origin:left}
+.links a:hover:after{transform:scaleX(1)}
+.nav-actions{display:flex;gap:10px;align-items:center}
+
+/* ---------- Hero ---------- */
+.hero{padding:58px 0 76px;display:grid;grid-template-columns:1.02fr .98fr;align-items:center;gap:54px}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;color:var(--plum);font-size:12px;font-weight:850;letter-spacing:.14em;text-transform:uppercase}
+.eyebrow:before{content:"";width:24px;height:2px;background:var(--lime)}
+h1{font-family:Georgia,serif;font-size:clamp(46px,6vw,76px);line-height:.99;letter-spacing:-.055em;color:var(--plum);margin:18px 0 22px;max-width:610px}
+h1 em{font-weight:400;color:var(--berry)}
+.hero-copy{max-width:490px;color:#65575c;font-size:17px}
+.search{margin-top:28px;display:flex;align-items:center;gap:6px;background:var(--white);border-radius:999px;padding:6px 6px 6px 18px;box-shadow:var(--shadow);max-width:540px;border:1px solid var(--line)}
+.search svg{width:18px;height:18px;color:var(--muted);flex:none}
+.search input{flex:1;min-width:0;border:0;background:transparent;padding:10px 6px;font-size:15px;outline:none}
+.search select{border:0;border-left:1px solid var(--line);background:transparent;padding:10px 8px;font-size:13px;color:var(--plum);font-weight:650;outline:none}
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:20px}
+.hero-note{margin-top:22px;color:var(--muted);font-size:12px}
+.hero-visual{position:relative;min-height:470px}
+.hero-photo{position:absolute;inset:0 16px 18px 0;border-radius:48% 48% 24px 24px;overflow:hidden;background:var(--rose)}
+.hero-photo img{width:100%;height:100%;object-fit:cover}
+.float-tag{position:absolute;right:0;bottom:0;background:var(--lime);color:var(--plum);padding:17px 20px;border-radius:18px;box-shadow:var(--shadow);font-size:13px;font-weight:800;max-width:205px}
+.float-card{position:absolute;left:-18px;top:54%;background:var(--white);border-radius:18px;box-shadow:var(--shadow-lg);padding:12px 14px;display:flex;gap:11px;align-items:center;width:262px;animation:bob 5s ease-in-out infinite}
+.float-card img{width:46px;height:46px;border-radius:12px;object-fit:cover}
+.float-card b{display:block;font-size:13px;color:var(--plum)}
+.float-card small{font-size:11px;color:var(--muted)}
+@keyframes bob{50%{transform:translateY(-8px)}}
+.demo{display:inline-block;background:var(--rose);color:var(--plum);border-radius:999px;padding:5px 9px;font-size:10px;font-weight:850;letter-spacing:.04em;text-transform:uppercase}
+
+/* ---------- Sections ---------- */
+.section{padding:76px 0}
+.section-head{display:flex;justify-content:space-between;align-items:end;gap:24px;margin-bottom:28px}
+.section-kicker{color:var(--plum);font-size:12px;letter-spacing:.14em;text-transform:uppercase;font-weight:850}
+.section h2{font:700 clamp(32px,4vw,46px)/1.05 Georgia,serif;color:var(--plum);letter-spacing:-.035em;margin:9px 0 0}
+.section-intro{max-width:430px;color:var(--muted);margin:0}
+.note{text-align:center;color:var(--muted);font-size:11px;margin:17px 0 0}
+
+/* Categories */
+.categories{display:grid;grid-template-columns:repeat(5,1fr);gap:16px}
+.category{background:var(--white);padding:12px;border-radius:20px;box-shadow:var(--shadow);transition:.2s;border:2px solid transparent;text-align:left}
+.category:hover{transform:translateY(-4px)}
+.category.active{border-color:var(--plum)}
+.category img{width:100%;height:140px;object-fit:cover;border-radius:14px}
+.category h3{color:var(--plum);font-size:17px;margin:12px 5px 3px}
+.category p{color:var(--muted);font-size:12px;margin:0 5px 5px}
+
+/* Explore / listings */
+.food-section{background:var(--ivory-deep)}
+.toolbar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;margin-bottom:22px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{border:1px solid rgba(110,30,59,.22);background:transparent;color:var(--plum);border-radius:999px;padding:8px 14px;font-size:13px;font-weight:700;transition:.15s}
+.chip:hover{background:var(--white)}
+.chip[aria-pressed="true"]{background:var(--plum);color:var(--ivory);border-color:var(--plum)}
+.controls{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.field-inline{display:flex;align-items:center;gap:8px;background:var(--white);border:1px solid var(--line);border-radius:999px;padding:7px 14px;font-size:13px;color:var(--plum);font-weight:650}
+.field-inline select,.field-inline input{border:0;background:transparent;outline:none;font-weight:650;color:var(--plum)}
+.field-inline input[type=range]{accent-color:var(--plum);width:96px}
+.view-toggle{display:flex;background:var(--white);border:1px solid var(--line);border-radius:999px;padding:3px}
+.view-toggle button{border:0;background:transparent;border-radius:999px;padding:7px 13px;font-size:13px;font-weight:750;color:var(--plum)}
+.view-toggle button[aria-pressed="true"]{background:var(--lime)}
+.result-count{font-size:13px;color:var(--muted);margin:0 0 14px}
+.food-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.food-card{background:var(--white);border-radius:20px;overflow:hidden;box-shadow:var(--shadow);transition:.2s;display:flex;flex-direction:column}
+.food-card:hover{transform:translateY(-4px)}
+.food-media{position:relative}
+.food-media img{width:100%;height:190px;object-fit:cover}
+.fav{position:absolute;top:12px;right:12px;width:38px;height:38px;border-radius:50%;border:0;background:rgba(255,253,246,.92);display:grid;place-items:center;color:var(--plum);transition:.2s}
+.fav svg{width:18px;height:18px}
+.fav[aria-pressed="true"] svg{fill:var(--plum)}
+.fav:hover{transform:scale(1.08)}
+.pickup-pill{position:absolute;left:12px;bottom:12px;background:var(--plum);color:var(--ivory);font-size:11px;font-weight:800;padding:6px 10px;border-radius:999px}
+.food-info{padding:17px;display:flex;flex-direction:column;flex:1}
+.food-top{display:flex;justify-content:space-between;gap:10px;align-items:start}
+.food-info h3{font-size:17px;color:var(--plum);margin:0 0 4px}
+.business{font-size:12px;color:var(--muted)}
+.discount{background:var(--rose);color:var(--plum);font-size:11px;font-weight:850;padding:6px 9px;border-radius:999px;white-space:nowrap}
+.meta{display:flex;flex-wrap:wrap;gap:6px 12px;font-size:12px;color:var(--muted);margin-top:10px}
+.meta span{display:inline-flex;align-items:center;gap:4px}
+.price-row{display:flex;align-items:center;gap:9px;margin-top:auto;padding-top:15px}
+.price{font-size:20px;font-weight:850;color:var(--plum)}
+.old-price{font-size:12px;color:#9a8e91;text-decoration:line-through}
+.price-row .btn{margin-left:auto}
+.stock{font-size:11px;color:#64752b;margin-top:6px;font-weight:650}
+.stock.low{color:#a3324f}
+.empty{grid-column:1/-1;text-align:center;padding:50px 20px;background:var(--white);border-radius:20px;color:var(--muted)}
+.empty b{display:block;font:700 22px Georgia,serif;color:var(--plum);margin-bottom:6px}
+
+/* Surprise bags */
+.bags{display:grid;grid-template-columns:1.1fr 1fr 1fr 1fr;gap:16px;align-items:stretch}
+.bag-intro{background:var(--plum);color:var(--ivory);border-radius:24px;padding:28px;display:flex;flex-direction:column;justify-content:space-between;position:relative;overflow:hidden}
+.bag-intro h2{color:var(--ivory)!important}
+.bag-intro p{color:#e8cbd6;font-size:14px}
+.bag-intro:after{content:"?";position:absolute;right:-10px;bottom:-60px;font:700 220px Georgia,serif;color:rgba(234,176,200,.18)}
+.bag{background:var(--white);border-radius:24px;padding:22px;box-shadow:var(--shadow);display:flex;flex-direction:column;transition:.2s}
+.bag:hover{transform:translateY(-4px)}
+.bag-art{height:120px;border-radius:18px;display:grid;place-items:center;margin-bottom:16px;position:relative}
+.bag-art svg{width:74px;height:74px}
+.bag h3{color:var(--plum);font-size:18px;margin:0 0 4px}
+.bag p{color:var(--muted);font-size:13px;margin:0 0 14px}
+.bag .price-row{padding-top:0;margin-top:auto}
+
+/* How it works */
+.how-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:34px}
+.step{padding:23px 20px;border:1px solid rgba(110,30,59,.16);border-radius:20px;background:rgba(255,253,246,.55)}
+.step-no{width:38px;height:38px;display:grid;place-items:center;background:var(--lime);color:var(--plum);border-radius:50%;font-weight:900;margin-bottom:18px}
+.step h3{font-size:17px;color:var(--plum);margin-bottom:7px}
+.step p{font-size:13px;color:var(--muted);margin:0}
+
+/* Why */
+.why{background:var(--plum);color:var(--ivory)}
+.why .section-kicker,.why h2{color:var(--ivory)!important}
+.why .section-intro{color:#e8cbd6}
+.why-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:32px}
+.why-card{padding:22px 18px;border:1px solid rgba(246,245,214,.22);border-radius:18px;transition:.2s}
+.why-card:hover{background:rgba(246,245,214,.06)}
+.why-icon{font-size:25px;margin-bottom:15px}
+.why-card h3{font-size:16px;margin-bottom:7px}
+.why-card p{font-size:13px;color:#e8cbd6;margin:0}
+
+/* Businesses */
+.biz{display:grid;grid-template-columns:.9fr 1.1fr;gap:44px;align-items:center}
+.biz-list{list-style:none;padding:0;margin:22px 0 26px;display:grid;gap:10px}
+.biz-list li{display:flex;gap:10px;align-items:start;color:#65575c;font-size:15px}
+.biz-list li:before{content:"✓";flex:none;width:22px;height:22px;border-radius:50%;background:var(--lime);color:var(--plum);font-size:12px;font-weight:900;display:grid;place-items:center;margin-top:1px}
+.dash{background:var(--white);border-radius:26px;box-shadow:var(--shadow-lg);padding:22px;border:1px solid var(--line)}
+.dash-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:16px}
+.dash-head b{color:var(--plum);font-size:15px}
+.dash-head span{font-size:11px;color:var(--muted)}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-bottom:16px}
+.stat{background:var(--ivory);border-radius:16px;padding:13px}
+.stat small{display:block;font-size:11px;color:var(--muted);font-weight:650}
+.stat b{font:700 26px Georgia,serif;color:var(--plum)}
+.dash-table{width:100%;border-collapse:collapse;font-size:13px}
+.dash-table th{text-align:left;font-size:11px;color:var(--muted);font-weight:700;text-transform:uppercase;letter-spacing:.06em;padding:8px 6px;border-bottom:1px solid var(--line)}
+.dash-table td{padding:10px 6px;border-bottom:1px solid var(--line);color:var(--ink)}
+.dash-table tr:last-child td{border-bottom:0}
+.stepper{display:inline-flex;align-items:center;border:1px solid var(--line);border-radius:999px;overflow:hidden}
+.stepper button{border:0;background:transparent;width:28px;height:28px;color:var(--plum);font-weight:900}
+.stepper button:hover{background:var(--ivory)}
+.stepper output{min-width:24px;text-align:center;font-weight:800;color:var(--plum)}
+.status{font-size:11px;font-weight:800;padding:4px 8px;border-radius:999px;background:var(--lime-soft);color:#4d5a1d}
+.status.out{background:var(--rose-soft);color:var(--plum)}
+
+/* Audiences */
+.audience{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:30px}
+.aud{border-radius:22px;padding:24px;background:var(--white);box-shadow:var(--shadow)}
+.aud .tag{display:inline-block;font-size:11px;font-weight:850;letter-spacing:.08em;text-transform:uppercase;padding:5px 10px;border-radius:999px;margin-bottom:14px}
+.aud h3{color:var(--plum);font-size:19px;margin-bottom:8px}
+.aud ul{margin:0;padding-left:18px;color:var(--muted);font-size:13px;display:grid;gap:4px}
+
+/* Impact + reviews */
+.impact{display:grid;grid-template-columns:.9fr 1.1fr;gap:44px;align-items:center}
+.impact-art{min-height:320px;border-radius:28px;background:var(--rose);display:grid;place-items:center;position:relative;overflow:hidden;padding:26px}
+.impact-art:after{content:"";position:absolute;width:190px;height:190px;border:2px solid rgba(110,30,59,.25);border-radius:50%;right:-50px;bottom:-75px}
+.impact-stats{display:grid;grid-template-columns:1fr 1fr;gap:12px;width:100%;position:relative;z-index:1}
+.impact-stats div{background:rgba(255,253,246,.7);border-radius:18px;padding:18px}
+.impact-stats b{display:block;font:700 34px Georgia,serif;color:var(--plum);letter-spacing:-.03em}
+.impact-stats small{font-size:12px;color:var(--plum);font-weight:650}
+.impact-copy p{color:var(--muted);max-width:480px}
+.impact-points{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}
+.impact-points span{background:var(--lime);color:var(--plum);padding:9px 13px;border-radius:999px;font-size:12px;font-weight:800}
+.reviews{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.review{background:var(--white);border-radius:22px;padding:22px;box-shadow:var(--shadow)}
+.stars{color:var(--plum);letter-spacing:2px;font-size:14px}
+.review p{color:#4f4448;font-size:14px;margin:12px 0 16px}
+.reviewer{display:flex;align-items:center;gap:10px;font-size:13px}
+.avatar{width:36px;height:36px;border-radius:50%;display:grid;place-items:center;font-weight:850;color:var(--plum)}
+.reviewer small{display:block;color:var(--muted);font-size:11px}
+
+/* CTA band */
+.cta{background:var(--lime);border-radius:30px;padding:44px;display:flex;justify-content:space-between;align-items:center;gap:24px}
+.cta h2{margin:0!important}
+.cta p{margin:8px 0 0;color:var(--plum);opacity:.8}
+
+/* Footer: logo keeps its own cream background on a matching tile */
+.footer{background:var(--plum-deep);color:var(--ivory);padding:46px 0 24px;margin-top:76px}
+.footer-top{display:flex;justify-content:space-between;gap:28px;align-items:start}
+.footer-brand .logo{width:118px;border-radius:16px;border:8px solid var(--ivory);box-sizing:content-box}
+.footer-brand p{max-width:270px;color:#e8cbd6;font-size:13px;margin-top:14px}
+.footer-cols{display:flex;gap:54px;flex-wrap:wrap}
+.footer-cols h4{margin:0 0 10px;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--lime)}
+.footer-cols a{display:block;font-size:13px;color:#f3dfe7;margin-bottom:7px}
+.footer-cols a:hover{color:var(--white)}
+.copyright{border-top:1px solid rgba(246,245,214,.2);margin-top:28px;padding-top:18px;color:#c9aab7;font-size:11px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+
+/* ---------- Dialogs ---------- */
+dialog{border:0;padding:0;border-radius:26px;background:var(--ivory);color:var(--ink);box-shadow:var(--shadow-lg);width:min(560px,calc(100% - 28px));max-height:calc(100% - 28px)}
+dialog::backdrop{background:rgba(50,19,38,.5);backdrop-filter:blur(3px)}
+dialog[open]{animation:pop .22s ease-out}
+@keyframes pop{from{opacity:0;transform:translateY(14px) scale(.98)}}
+.dlg-close{position:absolute;top:14px;right:14px;z-index:2;width:38px;height:38px;border-radius:50%;border:0;background:rgba(255,253,246,.92);color:var(--plum);font-size:20px;line-height:1}
+.dlg-body{padding:26px}
+.dlg-body h2{font:700 30px/1.05 Georgia,serif;color:var(--plum);letter-spacing:-.03em;margin:0 0 6px}
+.detail-img{width:100%;height:240px;object-fit:cover}
+.detail-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:18px 0}
+.detail-grid div{background:var(--white);border-radius:14px;padding:11px 13px}
+.detail-grid small{display:block;font-size:11px;color:var(--muted);font-weight:650}
+.detail-grid b{font-size:14px;color:var(--plum)}
+.reserve-bar{display:flex;align-items:center;gap:14px;justify-content:space-between;flex-wrap:wrap}
+.reserve-bar .stepper button{width:38px;height:38px;font-size:16px}
+.reserve-bar .stepper output{min-width:34px;font-size:16px}
+.total{font-size:13px;color:var(--muted)}
+.total b{font-size:22px;color:var(--plum);display:block}
+.confirm{text-align:center;padding:36px 26px}
+.confirm-icon{width:74px;height:74px;border-radius:50%;background:var(--lime);display:grid;place-items:center;margin:0 auto 18px;font-size:34px;color:var(--plum)}
+.code{display:inline-block;margin:16px 0;padding:12px 20px;border-radius:14px;background:var(--white);border:2px dashed var(--plum);font:800 22px ui-monospace,monospace;color:var(--plum);letter-spacing:.12em}
+.tabs{display:flex;gap:6px;background:var(--white);border-radius:999px;padding:4px;margin:16px 0 20px}
+.tabs button{flex:1;border:0;background:transparent;border-radius:999px;padding:9px 10px;font-weight:750;font-size:13px;color:var(--plum)}
+.tabs button[aria-selected="true"]{background:var(--plum);color:var(--ivory)}
+.form{display:grid;gap:12px}
+.form label{display:grid;gap:5px;font-size:12px;font-weight:750;color:var(--plum)}
+.form input,.form select{border:1px solid rgba(110,30,59,.22);background:var(--white);border-radius:14px;padding:12px 14px;font-size:14px;outline:none}
+.form input:focus{border-color:var(--plum)}
+.acct{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.acct label{display:flex;align-items:center;gap:8px;background:var(--white);border:1px solid rgba(110,30,59,.22);border-radius:14px;padding:12px;cursor:pointer;font-size:13px}
+.acct input{accent-color:var(--plum)}
+.acct label:has(input:checked){border-color:var(--plum);box-shadow:inset 0 0 0 1px var(--plum)}
+.link-btn{border:0;background:none;color:var(--plum);font-weight:750;font-size:13px;text-decoration:underline;padding:0}
+.small-muted{font-size:12px;color:var(--muted);margin:0}
+
+/* My Cibo drawer */
+dialog.drawer{margin:0 0 0 auto;height:100%;max-height:100%;width:min(440px,100%);border-radius:26px 0 0 26px}
+dialog.drawer[open]{animation:slide .25s ease-out}
+@keyframes slide{from{transform:translateX(40px);opacity:0}}
+.profile-head{display:flex;gap:14px;align-items:center;margin:4px 0 6px}
+.profile-head .avatar{width:54px;height:54px;font-size:20px;background:var(--rose)}
+.profile-head b{display:block;color:var(--plum);font-size:17px}
+.res-list{display:grid;gap:10px}
+.res{background:var(--white);border-radius:16px;padding:12px;display:flex;gap:12px;align-items:center}
+.res img{width:58px;height:58px;border-radius:12px;object-fit:cover;flex:none}
+.res b{display:block;color:var(--plum);font-size:14px}
+.res small{display:block;color:var(--muted);font-size:11px}
+.res .right{margin-left:auto;text-align:right;flex:none}
+.res .status{display:inline-block;margin-bottom:6px}
+.toggle-row{display:flex;justify-content:space-between;align-items:center;background:var(--white);border-radius:14px;padding:12px 14px;font-size:14px;color:var(--plum);font-weight:650}
+.switch{appearance:none;width:42px;height:24px;border-radius:999px;background:#d8d3b8;position:relative;cursor:pointer;transition:.2s;flex:none}
+.switch:before{content:"";position:absolute;top:3px;left:3px;width:18px;height:18px;border-radius:50%;background:var(--white);transition:.2s}
+.switch:checked{background:var(--plum)}
+.switch:checked:before{left:21px}
+
+/* Notifications popover */
+.notif-wrap{position:relative}
+.notif{position:absolute;right:0;top:52px;width:320px;background:var(--white);border-radius:20px;box-shadow:var(--shadow-lg);padding:14px;border:1px solid var(--line)}
+.notif[hidden]{display:none}
+.notif h4{margin:2px 4px 10px;color:var(--plum);font-size:14px}
+.notif-item{display:flex;gap:10px;padding:10px;border-radius:14px;font-size:13px;color:#4f4448}
+.notif-item:hover{background:var(--ivory)}
+.notif-item i{flex:none;width:30px;height:30px;border-radius:50%;background:var(--lime-soft);display:grid;place-items:center;font-style:normal}
+.notif-item small{display:block;color:var(--muted);font-size:11px}
+
+/* Toast */
+.toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,30px);opacity:0;background:var(--plum);color:var(--ivory);padding:13px 20px;border-radius:999px;font-size:14px;font-weight:650;box-shadow:var(--shadow-lg);transition:.25s;z-index:100;pointer-events:none;max-width:calc(100% - 28px)}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+@media(max-width:980px){.links{display:none}.categories{grid-template-columns:repeat(3,1fr)}.bags{grid-template-columns:1fr 1fr}.biz,.impact{grid-template-columns:1fr;gap:30px}}
+@media(max-width:850px){.hero{gap:30px}.hero-visual{min-height:380px}.why-grid,.how-grid,.food-grid,.reviews,.audience{grid-template-columns:repeat(2,1fr)}.cta{flex-direction:column;align-items:flex-start;padding:32px}}
+@media(max-width:620px){
+  .wrap{width:min(100% - 28px,520px)}.nav-inner{height:72px;gap:10px}.brand .logo{height:54px}.nav-actions{gap:6px}.nav-actions .btn{padding:10px 13px;font-size:12px}.hide-sm{display:none}.icon-btn{width:38px;height:38px}
+  .hero{grid-template-columns:1fr;padding:40px 0 56px;gap:28px}.hero-visual{min-height:330px}.hero-photo{inset:0 10px 14px 0}.float-card{left:8px;top:auto;bottom:70px;width:210px}
+  .search select{display:none}
+  .section{padding:55px 0}.section-head{display:block}.section-intro{margin-top:12px}
+  .categories{grid-template-columns:repeat(2,1fr);gap:11px}.category img{height:110px}
+  .food-grid{grid-template-columns:1fr 1fr;gap:11px}.food-media img{height:130px}.food-info{padding:12px}.food-info h3{font-size:14px}.discount{font-size:9px;padding:5px 7px}.price{font-size:17px}.meta{font-size:11px}.price-row{flex-wrap:wrap}.price-row .btn{margin-left:0;width:100%}
+  .bags,.why-grid,.reviews,.audience{grid-template-columns:1fr}.how-grid{gap:10px}.step{padding:17px 14px}
+  .stats{grid-template-columns:1fr 1fr 1fr}.stat b{font-size:20px}.dash{padding:16px}.dash-table .hide-xs{display:none}
+  .footer-top{display:block}.footer-cols{margin-top:26px;gap:30px}
+  .detail-grid{grid-template-columns:1fr}.notif{position:fixed;left:14px;right:14px;top:80px;width:auto}
+}
+@media(max-width:390px){.food-grid{grid-template-columns:1fr}.food-media img{height:180px}.nav-actions .btn-light{display:none}}
+</style>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="#home" aria-label="Cibo home"><span class="logo" role="img" aria-label="CIBO logo"></span></a>
+    <nav class="links" aria-label="Main">
+      <a href="#explore">Explore Food</a>
+      <a href="#surprise">Surprise Bags</a>
+      <a href="#how">How It Works</a>
+      <a href="#business">For Businesses</a>
+      <a href="#impact">Impact</a>
+    </nav>
+    <div class="nav-actions">
+      <div class="notif-wrap">
+        <button class="icon-btn" id="notifBtn" aria-label="Notifications" aria-expanded="false" aria-controls="notifPanel">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/></svg>
+          <span class="badge-dot" id="notifCount">2</span>
+        </button>
+        <div class="notif" id="notifPanel" hidden role="region" aria-label="Notifications">
+          <h4>Notifications</h4>
+          <div id="notifList"></div>
+        </div>
+      </div>
+      <button class="icon-btn" id="myCiboBtn" aria-label="My Cibo: profile and reservations">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg>
+        <span class="badge-dot" id="resCount" hidden>0</span>
+      </button>
+      <button class="btn btn-light hide-sm" data-auth="login" id="loginBtn">Login</button>
+      <button class="btn btn-primary" data-auth="signup" id="signupBtn">Sign Up</button>
+    </div>
+  </div>
+</header>
+
+<main>
+  <!-- Hero -->
+  <section class="wrap hero" id="home">
+    <div>
+      <span class="eyebrow">A little less waste, a lot more taste</span>
+      <h1>Good food deserves <em>a second chance.</em></h1>
+      <p class="hero-copy">Discover delicious surplus food at better prices. Save money, support local businesses and help keep good food out of the bin.</p>
+      <form class="search" id="heroSearch" role="search">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        <label class="sr-only" for="heroQuery">Search food or businesses</label>
+        <input id="heroQuery" type="search" placeholder="Croissants, salads, a café nearby…" autocomplete="off">
+        <label class="sr-only" for="heroCat">Category</label>
+        <select id="heroCat"><option value="all">All food</option><option value="bakery">Bakery</option><option value="meals">Meals</option><option value="fruits">Fruits</option><option value="snacks">Snacks</option><option value="desserts">Desserts</option></select>
+        <button class="btn btn-primary" type="submit">Search</button>
+      </form>
+      <div class="hero-actions">
+        <a class="btn btn-lime" href="#surprise">Try a Surprise Bag</a>
+        <a class="btn btn-light" href="#how">How It Works</a>
+      </div>
+      <p class="hero-note">Rescue something delicious today. <span class="demo">Student project preview</span></p>
+    </div>
+    <div class="hero-visual">
+      <div class="hero-photo"><img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=1100&q=85" alt="Freshly baked bread and pastries" fetchpriority="high"></div>
+      <div class="float-card" aria-hidden="true">
+        <img src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=160&q=70" alt="">
+        <div><b>Butter Croissant · ₹45</b><small>Pickup tonight 6–8 pm · 3 left</small></div>
+      </div>
+      <div class="float-tag">Good food. Great finds. Less waste. ♡</div>
+    </div>
+  </section>
+
+  <!-- Categories -->
+  <section class="section wrap" id="categories">
+    <div class="section-head">
+      <div><div class="section-kicker">Find your favourite</div><h2>What are you craving?</h2></div>
+      <p class="section-intro">Browse food by category and find something lovely for your next meal.</p>
+    </div>
+    <div class="categories" id="categoryCards">
+      <button class="category" data-cat="bakery"><img src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=600&q=80" alt=""><h3>Bakery</h3><p>Freshly baked favourites</p></button>
+      <button class="category" data-cat="meals"><img src="https://images.unsplash.com/photo-1528735602780-2552fd46c7af?auto=format&fit=crop&w=600&q=80" alt=""><h3>Meals</h3><p>Ready-to-enjoy bites</p></button>
+      <button class="category" data-cat="fruits"><img src="https://images.unsplash.com/photo-1610832958506-aa56368176cf?auto=format&fit=crop&w=600&q=80" alt=""><h3>Fruits</h3><p>Fresh and seasonal</p></button>
+      <button class="category" data-cat="snacks"><img src="https://images.unsplash.com/photo-1558961363-fa8fdf82db35?auto=format&fit=crop&w=600&q=80" alt=""><h3>Snacks</h3><p>Little treats and more</p></button>
+      <button class="category" data-cat="desserts"><img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=600&q=80" alt=""><h3>Desserts</h3><p>Sweet endings</p></button>
+    </div>
+  </section>
+
+  <!-- Explore -->
+  <section class="section food-section" id="explore">
+    <div class="wrap">
+      <div class="section-head">
+        <div><div class="section-kicker">Good finds, waiting for you</div><h2>Available near you</h2></div>
+        <p class="section-intro">Search, filter and sort surplus food. Tap any item to see pickup details and reserve it.</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="chips" id="chips" role="group" aria-label="Filter by category">
+          <button class="chip" data-cat="all" aria-pressed="true">All</button>
+          <button class="chip" data-cat="bakery" aria-pressed="false">Bakery</button>
+          <button class="chip" data-cat="meals" aria-pressed="false">Meals</button>
+          <button class="chip" data-cat="fruits" aria-pressed="false">Fruits</button>
+          <button class="chip" data-cat="snacks" aria-pressed="false">Snacks</button>
+          <button class="chip" data-cat="desserts" aria-pressed="false">Desserts</button>
+        </div>
+        <div class="controls">
+          <label class="field-inline"><span class="sr-only">Search listings</span>
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+            <input id="query" type="search" placeholder="Search" style="width:110px">
+          </label>
+          <label class="field-inline">Max ₹<output id="maxOut">150</output><input id="maxPrice" type="range" min="40" max="150" step="5" value="150" aria-label="Maximum price"></label>
+          <label class="field-inline"><span class="sr-only">Pickup time</span>
+            <select id="pickup"><option value="any">Any pickup</option><option value="now">Pickup now</option><option value="tonight">This evening</option></select>
+          </label>
+          <label class="field-inline"><span class="sr-only">Sort by</span>
+            <select id="sort"><option value="near">Nearest</option><option value="discount">Biggest discount</option><option value="price">Lowest price</option><option value="soon">Pickup soonest</option></select>
+          </label>
+        </div>
+      </div>
+
+      <p class="result-count" id="resultCount" aria-live="polite"></p>
+      <div class="food-grid" id="grid"></div>
+      <p class="note">Food items, prices, businesses, locations and availability shown are illustrative demo content, not live listings.</p>
+    </div>
+  </section>
+
+  <!-- Surprise bags -->
+  <section class="section wrap" id="surprise">
+    <div class="bags">
+      <div class="bag-intro">
+        <div>
+          <div class="section-kicker" style="color:var(--lime)">Mystery, but make it delicious</div>
+          <h2>Surprise Bags</h2>
+          <p style="margin-top:14px">Local businesses fill a bag with whatever's left at the end of the day. You won't know exactly what's inside — just that it's worth at least three times what you pay.</p>
+        </div>
+        <p class="small-muted" style="color:#e8cbd6;position:relative;z-index:1">Contents vary daily · dietary tags shown on each bag</p>
+      </div>
+      <div id="bagCards" style="display:contents"></div>
+    </div>
+  </section>
+
+  <!-- How it works -->
+  <section class="section wrap" id="how" style="padding-top:20px">
+    <div class="section-head">
+      <div><div class="section-kicker">Simple as can be</div><h2>How Cibo works</h2></div>
+      <p class="section-intro">Four easy steps between discovering a great deal and enjoying good food.</p>
+    </div>
+    <div class="how-grid">
+      <article class="step"><div class="step-no">01</div><h3>Discover</h3><p>Search and filter surplus food from local businesses, in a simple list.</p></article>
+      <article class="step"><div class="step-no">02</div><h3>Choose</h3><p>Check the original and discounted price, quantity left, pickup time and location.</p></article>
+      <article class="step"><div class="step-no">03</div><h3>Reserve</h3><p>Reserve in a tap and get a booking code instantly.</p></article>
+      <article class="step"><div class="step-no">04</div><h3>Collect</h3><p>Show your code at the counter during the pickup window and enjoy.</p></article>
+    </div>
+  </section>
+
+  <!-- Why -->
+  <section class="section why" id="why">
+    <div class="wrap">
+      <div class="section-head">
+        <div><div class="section-kicker">A good choice all around</div><h2>Why choose Cibo?</h2></div>
+        <p class="section-intro">Small everyday choices can make a meaningful difference.</p>
+      </div>
+      <div class="why-grid">
+        <article class="why-card"><div class="why-icon">♡</div><h3>Save on good food</h3><p>Enjoy delicious food at more affordable prices.</p></article>
+        <article class="why-card"><div class="why-icon">✳</div><h3>Waste less</h3><p>Give perfectly good surplus food another chance.</p></article>
+        <article class="why-card"><div class="why-icon">⌂</div><h3>Support local</h3><p>Discover and support food businesses in your community.</p></article>
+        <article class="why-card"><div class="why-icon">♧</div><h3>Choose consciously</h3><p>Make a more thoughtful choice with food that is already prepared.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <!-- For businesses -->
+  <section class="section wrap" id="business">
+    <div class="biz">
+      <div>
+        <div class="section-kicker">For cafés, bakeries & kitchens</div>
+        <h2>Turn today's surplus into tomorrow's regulars.</h2>
+        <ul class="biz-list">
+          <li>Register your business and set up a profile in minutes</li>
+          <li>Add, edit and remove food listings whenever you like</li>
+          <li>Manage quantities and availability in real time</li>
+          <li>See incoming reservations and mark pickups as completed</li>
+        </ul>
+        <button class="btn btn-primary" data-auth="signup" data-acct="business">Register your business&nbsp; →</button>
+      </div>
+      <div class="dash" aria-label="Business dashboard preview">
+        <div class="dash-head"><b>Demo Bakery · Dashboard</b><span class="demo">Preview</span></div>
+        <div class="stats">
+          <div class="stat"><small>Live listings</small><b id="bizLive">3</b></div>
+          <div class="stat"><small>Reservations today</small><b>12</b></div>
+          <div class="stat"><small>Completed pickups</small><b>9</b></div>
+        </div>
+        <table class="dash-table">
+          <thead><tr><th>Item</th><th class="hide-xs">Pickup</th><th>Qty</th><th>Status</th></tr></thead>
+          <tbody id="bizRows"></tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- Audiences -->
+  <section class="section wrap" style="padding-top:0">
+    <div class="section-head">
+      <div><div class="section-kicker">One platform, three sides</div><h2>Built for everyone at the table</h2></div>
+    </div>
+    <div class="audience">
+      <article class="aud"><span class="tag" style="background:var(--rose)">Customers</span><h3>Eat well for less</h3><ul><li>Browse, search, filter and sort listings</li><li>Save favourites and reserve in a tap</li><li>Track active, past and cancelled reservations</li><li>Choose which notifications you get</li></ul></article>
+      <article class="aud"><span class="tag" style="background:var(--lime)">Businesses</span><h3>Waste less, earn more</h3><ul><li>Business registration and profile</li><li>Listing, quantity and availability tools</li><li>Reservation management</li><li>Completed pickup history</li></ul></article>
+      <article class="aud"><span class="tag" style="background:var(--plum);color:var(--ivory)">Admins</span><h3>Keep Cibo trustworthy</h3><ul><li>Manage customers and businesses</li><li>Approve new business accounts</li><li>Moderate listings</li><li>Handle reports and complaints</li></ul></article>
+    </div>
+  </section>
+
+  <!-- Impact -->
+  <section class="section wrap" id="impact" style="padding-top:0">
+    <div class="impact">
+      <div class="impact-art">
+        <div class="impact-stats">
+          <div><b data-count="2480">0</b><small>meals rescued</small></div>
+          <div><b data-count="1.6" data-suffix="t">0</b><small>food kept from the bin</small></div>
+          <div><b data-count="64">0</b><small>local businesses</small></div>
+          <div><b data-count="3.9" data-suffix="t">0</b><small>CO₂e avoided</small></div>
+        </div>
+      </div>
+      <div class="impact-copy">
+        <div class="section-kicker">Every rescue counts</div>
+        <h2>Good for your plate. Better for the planet.</h2>
+        <p>When surplus food finds a happy home, less good food goes to waste. Every rescue is a small step towards a more thoughtful food system.</p>
+        <div class="impact-points"><span>Rescue food</span><span>Support local</span><span>Waste less</span></div>
+        <p style="font-size:11px;margin-top:18px">Figures shown are illustrative. Live impact statistics will be added when Cibo's real application data is available.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Reviews -->
+  <section class="section wrap" style="padding-top:0">
+    <div class="section-head">
+      <div><div class="section-kicker">Reviews & ratings</div><h2>Little rescues, big smiles</h2></div>
+      <p class="section-intro">What early testers said about the Cibo experience.</p>
+    </div>
+    <div class="reviews">
+      <article class="review"><div class="stars" aria-label="5 out of 5 stars">★★★★★</div><p>“My surprise bag had two croissants, a loaf and a cinnamon roll. Breakfast sorted for three days.”</p><div class="reviewer"><span class="avatar" style="background:var(--rose)">A</span><div><b>Ananya</b><small>Student · Demo review</small></div></div></article>
+      <article class="review"><div class="stars" aria-label="5 out of 5 stars">★★★★★</div><p>“Reserving takes seconds and the pickup code makes collecting so easy. Love how easy it is to browse.”</p><div class="reviewer"><span class="avatar" style="background:var(--lime)">R</span><div><b>Rohan</b><small>Customer · Demo review</small></div></div></article>
+      <article class="review"><div class="stars" aria-label="4 out of 5 stars">★★★★☆</div><p>“We used to throw away trays of pastries at closing. Now they're gone before we lock up.”</p><div class="reviewer"><span class="avatar" style="background:var(--ivory-deep)">M</span><div><b>Meera</b><small>Bakery owner · Demo review</small></div></div></article>
+    </div>
+  </section>
+
+  <section class="wrap">
+    <div class="cta">
+      <div><h2 style="font:700 clamp(28px,3.4vw,40px)/1.05 Georgia,serif;color:var(--plum);letter-spacing:-.03em">Ready to rescue something delicious?</h2><p>Create a free account to save favourites and reserve food near you.</p></div>
+      <div style="display:flex;gap:10px;flex-wrap:wrap"><button class="btn btn-primary" data-auth="signup">Sign Up</button><a class="btn btn-light" href="#explore">Explore Food</a></div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer" id="footer">
+  <div class="wrap">
+    <div class="footer-top">
+      <div class="footer-brand"><span class="logo" role="img" aria-label="CIBO logo"></span><p>Good food deserves a second chance. Discover surplus, save more and waste less with Cibo.</p></div>
+      <div class="footer-cols">
+        <div><h4>Explore</h4><a href="#explore">Food near you</a><a href="#surprise">Surprise Bags</a><a href="#categories">Categories</a></div>
+        <div><h4>Cibo</h4><a href="#why">About</a><a href="#how">How it works</a><a href="#business">For businesses</a></div>
+        <div><h4>Help</h4><a href="#how">FAQs</a><a href="#footer">Contact</a><a href="#footer">Terms</a><a href="#footer">Privacy</a></div>
+      </div>
+    </div>
+    <div class="copyright"><span>© 2026 Cibo · University project prototype</span><span>All listings and figures are demo content.</span></div>
+  </div>
+</footer>
+
+<!-- Product details / reservation -->
+<dialog id="detailDlg" aria-labelledby="detailTitle">
+  <button class="dlg-close" data-close aria-label="Close">×</button>
+  <div id="detailContent"></div>
+</dialog>
+
+<!-- Auth -->
+<dialog id="authDlg" aria-labelledby="authTitle">
+  <button class="dlg-close" data-close aria-label="Close">×</button>
+  <div class="dlg-body">
+    <span class="logo" role="img" aria-label="CIBO logo" style="height:58px;margin-bottom:12px"></span>
+    <h2 id="authTitle">Welcome back</h2>
+    <p class="small-muted" id="authSub">Log in to see your reservations and saved food.</p>
+    <div class="tabs" role="tablist">
+      <button role="tab" data-tab="login" aria-selected="true">Login</button>
+      <button role="tab" data-tab="signup" aria-selected="false">Sign up</button>
+    </div>
+    <form class="form" id="authForm" novalidate>
+      <div class="acct" data-only="signup">
+        <label><input type="radio" name="acct" value="customer" checked> Customer</label>
+        <label><input type="radio" name="acct" value="business"> Business</label>
+      </div>
+      <label data-only="signup">Full name or business name<input name="name" autocomplete="name" placeholder="Your name"></label>
+      <label>Email<input name="email" type="email" autocomplete="email" placeholder="you@example.com" required></label>
+      <label data-only="login signup">Password<input name="password" type="password" autocomplete="current-password" placeholder="••••••••" minlength="6" required></label>
+      <button class="btn btn-primary btn-block" type="submit" id="authSubmit">Login</button>
+      <p class="small-muted" style="text-align:center" data-only="login"><button type="button" class="link-btn" data-tab="forgot">Forgot your password?</button></p>
+      <p class="small-muted" style="text-align:center" data-only="forgot"><button type="button" class="link-btn" data-tab="login">Back to login</button></p>
+    </form>
+    <p class="small-muted" style="margin-top:14px;text-align:center">Preview only — accounts aren't created yet.</p>
+  </div>
+</dialog>
+
+<!-- My Cibo -->
+<dialog id="meDlg" class="drawer" aria-labelledby="meTitle">
+  <button class="dlg-close" data-close aria-label="Close">×</button>
+  <div class="dlg-body">
+    <div class="profile-head"><span class="avatar" id="meAvatar">G</span><div><b id="meName">Guest</b><span class="small-muted" id="meEmail">Not signed in · preview profile</span></div></div>
+    <h2 id="meTitle" class="sr-only">My Cibo</h2>
+    <div class="tabs" role="tablist" id="meTabs">
+      <button role="tab" data-me="active" aria-selected="true">Active</button>
+      <button role="tab" data-me="history" aria-selected="false">History</button>
+      <button role="tab" data-me="saved" aria-selected="false">Saved</button>
+      <button role="tab" data-me="settings" aria-selected="false">Profile</button>
+    </div>
+    <div id="mePanel"></div>
+  </div>
+</dialog>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+const SUPABASE_URL = "https://orrmdcqircogywtqyhgd.supabase.co";
+const SUPABASE_KEY = "sb_publishable_f-qCks7mkf6lM7qhx6rtRg_qwQFN14r";
+
+var supabase = window.supabase.createClient(
+    SUPABASE_URL,
+    SUPABASE_KEY
+);
+async function testSupabaseConnection() {
+    const { count, error } = await supabase
+        .from('food_listings')
+        .select('id');
+
+    if (error) {
+        console.error("Supabase connection failed:", error.message);
+    } else {
+        console.log("Supabase connected! Listings found:", count);
+    }
+}
+
+testSupabaseConnection();
+
+async function fetchFoodListings() {
+  const { data, error } = await supabase
+    .from('food_listings')
+    .select('*, businesses(name, address, area, city)')
+    .eq('status', 'active');
+
+  if (error) {
+    console.error("Error fetching food listings:", error.message);
+    return;
+  }
+
+  const regularListings = data.filter(item => item.listing_type === "regular");
+  const surpriseBags = data.filter(item => item.listing_type === "surprise_bag");
+
+  console.log("Regular listings:", regularListings);
+  console.log("Surprise bags:", surpriseBags);
+}
+fetchFoodListings();
+
+/* ---------- Demo data (illustrative only) ---------- */
+const U = id => `https://images.unsplash.com/${id}?auto=format&fit=crop&w=700&q=80`;
+const LISTINGS = [
+  {id:1,name:"Butter Croissant",biz:"Demo Bakery",cat:"bakery",img:U("photo-1555507036-ab1f4038808a"),price:45,old:75,qty:3,start:18,end:20,dist:0.6,rating:4.8,desc:"Flaky, all-butter croissants baked this morning."},
+  {id:2,name:"Veg Sandwich",biz:"Demo Cafe",cat:"meals",img:U("photo-1528735602780-2552fd46c7af"),price:60,old:100,qty:5,start:16,end:18,dist:1.1,rating:4.6,desc:"Grilled vegetable sandwich on sourdough with pesto."},
+  {id:3,name:"Artisan Bread",biz:"Demo Bakery",cat:"bakery",img:U("photo-1509440159596-0249088772ff"),price:70,old:100,qty:2,start:19,end:21,dist:0.6,rating:4.9,desc:"A rustic loaf from today's bake — perfect for toast."},
+  {id:4,name:"Garden Salad",biz:"Demo Kitchen",cat:"meals",img:U("photo-1540189549336-e6e99c3679fe"),price:85,old:130,qty:4,start:15,end:17,dist:1.8,rating:4.5,desc:"Crisp greens, roasted veg and a lemon-herb dressing."},
+  {id:5,name:"Chocolate Slice",biz:"Demo Patisserie",cat:"desserts",img:U("photo-1578985545062-69928b1d9587"),price:90,old:120,qty:6,start:18,end:21,dist:2.3,rating:4.7,desc:"Rich chocolate cake slices with ganache."},
+  {id:6,name:"Classic Burger",biz:"Demo Deli",cat:"meals",img:U("photo-1568901346375-23c9450c58cd"),price:105,old:150,qty:1,start:20,end:22,dist:2.9,rating:4.4,desc:"Hand-pressed veg patty, cheese and house sauce."},
+  {id:7,name:"Seasonal Fruit Box",biz:"Demo Greens",cat:"fruits",img:U("photo-1610832958506-aa56368176cf"),price:80,old:140,qty:4,start:14,end:19,dist:1.4,rating:4.6,desc:"Slightly imperfect but perfectly tasty seasonal fruit."},
+  {id:8,name:"Snack Box",biz:"Demo Corner Store",cat:"snacks",img:U("photo-1558961363-fa8fdf82db35"),price:50,old:90,qty:7,start:12,end:21,dist:0.9,rating:4.3,desc:"A mix of crisps, cookies and bars near best-before."},
+  {id:9,name:"Cinnamon Rolls (2)",biz:"Demo Patisserie",cat:"bakery",img:U("photo-1509365465985-25d11c17e812"),price:55,old:90,qty:3,start:17,end:20,dist:2.3,rating:4.8,desc:"Soft, sticky cinnamon rolls with cream cheese glaze."}
+];
+const BAGS = [
+  {id:101,name:"Bakery Surprise Bag",biz:"Demo Bakery",cat:"bag",img:U("photo-1555507036-ab1f4038808a"),price:99,old:300,qty:4,start:19,end:21,dist:0.6,rating:4.9,tint:"var(--rose)",tags:"Vegetarian",desc:"A mix of today's breads, pastries and buns."},
+  {id:102,name:"Café Meal Bag",biz:"Demo Cafe",cat:"bag",img:U("photo-1528735602780-2552fd46c7af"),price:129,old:390,qty:2,start:17,end:19,dist:1.1,rating:4.7,tint:"var(--lime)",tags:"Vegetarian · Contains dairy",desc:"Sandwiches, salads or wraps left at the end of service."},
+  {id:103,name:"Sweet Treats Bag",biz:"Demo Patisserie",cat:"bag",img:U("photo-1578985545062-69928b1d9587"),price:119,old:360,qty:3,start:18,end:21,dist:2.3,rating:4.8,tint:"var(--ivory-deep)",tags:"Contains nuts · Eggs",desc:"Cakes, slices and cookies from the dessert counter."}
+];
+const ALL = [...LISTINGS, ...BAGS];
+const byId = id => ALL.find(x => x.id === id);
+
+/* ---------- App state (in-page only for this preview) ---------- */
+const state = {cat:"all", q:"", max:150, pickup:"any", sort:"near", saved:new Set([3]), reservations:[], user:null,
+  prefs:{newNearby:true,reminders:true,favs:true,news:false},
+  notifications:[{i:"🥐",t:"New near you: Butter Croissant at Demo Bakery",s:"5 min ago"},{i:"♡",t:"A saved item is back: Artisan Bread",s:"1 h ago"}], unread:2};
+
+/* ---------- Helpers ---------- */
+const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
+const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const hr = h => { const p = h >= 12 ? "pm" : "am"; return (h % 12 || 12) + p; };
+const win = it => `${hr(it.start)}–${hr(it.end)}`;
+const off = it => Math.round((1 - it.price / it.old) * 100);
+const NOW = 17; // demo "current hour" so pickup filters behave predictably
+const heart = `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M12 21s-7.5-4.6-9.5-9.2C1 8.2 3.4 4.5 7 4.5c2.1 0 3.6 1.1 5 3 1.4-1.9 2.9-3 5-3 3.6 0 6 3.7 4.5 7.3C19.5 16.4 12 21 12 21z"/></svg>`;
+let toastTimer;
+function toast(msg){ const t=$("#toast"); t.textContent=msg; t.classList.add("show"); clearTimeout(toastTimer); toastTimer=setTimeout(()=>t.classList.remove("show"),2600); }
+function notify(icon, text){ state.notifications.unshift({i:icon,t:text,s:"Just now"}); state.unread++; renderNotifs(); }
+
+/* ---------- Listings ---------- */
+function filtered(){
+  const q = state.q.trim().toLowerCase();
+  let r = LISTINGS.filter(it =>
+    (state.cat === "all" || it.cat === state.cat) &&
+    it.price <= state.max &&
+    (!q || (it.name + " " + it.biz + " " + it.cat).toLowerCase().includes(q)) &&
+    (state.pickup === "any" || (state.pickup === "now" ? it.start <= NOW && it.end > NOW : it.start >= 17))
+  );
+  const s = {near:(a,b)=>a.dist-b.dist, discount:(a,b)=>off(b)-off(a), price:(a,b)=>a.price-b.price, soon:(a,b)=>a.start-b.start}[state.sort];
+  return r.sort(s);
+}
+function card(it){
+  const low = it.qty <= 2;
+  return `<article class="food-card">
+    <div class="food-media"><img src="${it.img}" alt="${esc(it.name)}" loading="lazy">
+      <button class="fav" data-fav="${it.id}" aria-pressed="${state.saved.has(it.id)}" aria-label="Save ${esc(it.name)}">${heart}</button>
+      <span class="pickup-pill">Pickup ${win(it)}</span></div>
+    <div class="food-info">
+      <div class="food-top"><div><h3>${esc(it.name)}</h3><div class="business">${esc(it.biz)}</div></div><span class="discount">${off(it)}% OFF</span></div>
+      <div class="meta"><span>📍 ${it.dist} km</span><span>★ ${it.rating}</span></div>
+      <div class="stock ${low?"low":""}">● ${it.qty} left${low?" — going fast":""}</div>
+      <div class="price-row"><span class="price">₹${it.price}</span><span class="old-price">₹${it.old}</span><button class="btn btn-primary btn-sm" data-open="${it.id}">Reserve</button></div>
+    </div></article>`;
+}
+function renderListings(){
+  const r = filtered();
+  $("#resultCount").textContent = `${r.length} ${r.length===1?"item":"items"} available${state.cat!=="all"?` in ${state.cat}`:""}`;
+  $("#grid").innerHTML = r.length ? r.map(card).join("") :
+    `<div class="empty"><b>Nothing matches just yet</b>Try a different category, a higher price or a wider pickup time.<br><br><button class="btn btn-light btn-sm" id="resetFilters">Reset filters</button></div>`;
+  $$("#chips .chip").forEach(c => c.setAttribute("aria-pressed", c.dataset.cat === state.cat));
+  $$("#categoryCards .category").forEach(c => c.classList.toggle("active", c.dataset.cat === state.cat));
+}
+function renderBags(){
+  const art = `<svg viewBox="0 0 64 64" fill="none" stroke="#6E1E3B" stroke-width="3" stroke-linejoin="round"><path d="M12 22h40l-3 34H15z" fill="#fffdf6"/><path d="M23 22v-4a9 9 0 0 1 18 0v4"/><text x="32" y="47" text-anchor="middle" font-family="Georgia" font-size="18" font-weight="700" fill="#6E1E3B" stroke="none">?</text></svg>`;
+  $("#bagCards").innerHTML = BAGS.map(b => `<article class="bag">
+    <div class="bag-art" style="background:${b.tint}">${art}</div>
+    <h3>${esc(b.name)}</h3><div class="business" style="margin-bottom:8px">${esc(b.biz)} · 📍 ${b.dist} km · Pickup ${win(b)}</div>
+    <p>${esc(b.desc)}<br><small>${esc(b.tags)}</small></p>
+    <div class="price-row"><span class="price">₹${b.price}</span><span class="old-price">worth ₹${b.old}</span><button class="btn btn-lime btn-sm" data-open="${b.id}">Reserve</button></div>
+  </article>`).join("");
+}
+
+/* ---------- Detail + reservation ---------- */
+const detailDlg = $("#detailDlg");
+function openDetail(id){
+  const it = byId(id); let qty = 1;
+  const reserved = state.reservations.filter(r => r.id===id && r.status==="active").reduce((n,r)=>n+r.qty,0);
+  const left = it.qty - reserved;
+  const draw = () => {
+    $("#detailContent").innerHTML = `<img class="detail-img" src="${it.img}" alt="${esc(it.name)}">
+    <div class="dlg-body">
+      <div class="food-top"><div><h2 id="detailTitle">${esc(it.name)}</h2><div class="business">${esc(it.biz)} · ★ ${it.rating}</div></div><span class="discount">${off(it)}% OFF</span></div>
+      <p style="color:#65575c;margin:14px 0 0">${esc(it.desc)}${it.tags?`<br><small class="small-muted">${esc(it.tags)}</small>`:""}</p>
+      <div class="detail-grid">
+        <div><small>Original price</small><b style="text-decoration:line-through;color:#9a8e91">₹${it.old}</b></div>
+        <div><small>Cibo price</small><b>₹${it.price}</b></div>
+        <div><small>Pickup time</small><b>Today, ${win(it)}</b></div>
+        <div><small>Location</small><b>${esc(it.biz)} · ${it.dist} km</b></div>
+        <div><small>Quantity left</small><b>${left > 0 ? left : "Sold out"}</b></div>
+        <div><small>Payment</small><b>Pay at pickup</b></div>
+      </div>
+      <div class="reserve-bar">
+        <div class="stepper" aria-label="Quantity"><button type="button" data-q="-1" aria-label="Decrease">−</button><output>${qty}</output><button type="button" data-q="1" aria-label="Increase">+</button></div>
+        <div class="total">Total<b>₹${it.price*qty}</b></div>
+        <button class="btn btn-primary" id="confirmRes" ${left<1?"disabled style='opacity:.5'":""}>Reserve now</button>
+      </div>
+    </div>`;
+  };
+  draw();
+  detailDlg.onclick = e => {
+    if (e.target === detailDlg || e.target.closest("[data-close]")) return detailDlg.close();
+    const q = e.target.closest("[data-q]");
+    if (q){ qty = Math.min(Math.max(1, qty + +q.dataset.q), Math.max(1,left)); draw(); }
+    if (e.target.closest("#confirmRes")){
+      const code = "CB-" + Math.random().toString(36).slice(2,6).toUpperCase();
+      state.reservations.unshift({code,id,qty,status:"active",when:"Today, "+win(it)});
+      notify("✓", `Reserved ${qty} × ${it.name}. Code ${code}`);
+      renderBadges();
+      $("#detailContent").innerHTML = `<div class="confirm">
+        <div class="confirm-icon">✓</div>
+        <h2 id="detailTitle" style="font:700 30px Georgia,serif;color:var(--plum);margin:0">You're all set!</h2>
+        <p style="color:#65575c;margin:8px 0 0">${qty} × ${esc(it.name)} from ${esc(it.biz)}</p>
+        <div class="code">${code}</div>
+        <p class="small-muted">Show this code at pickup · Today, ${win(it)} · Pay ₹${it.price*qty} at the counter</p>
+        <div style="display:flex;gap:10px;justify-content:center;margin-top:22px;flex-wrap:wrap">
+          <button class="btn btn-light" data-close>Keep browsing</button>
+          <button class="btn btn-primary" id="viewRes">View my reservations</button></div></div>`;
+      $("#viewRes").onclick = () => { detailDlg.close(); openMe("active"); };
+    }
+  };
+  detailDlg.showModal();
+}
+
+/* ---------- Auth ---------- */
+const authDlg = $("#authDlg");
+const AUTH = {login:["Welcome back","Log in to see your reservations and saved food.","Login"],
+              signup:["Join Cibo","Create a customer or business account.","Create account"],
+              forgot:["Reset password","Enter your email and we'll send a reset link.","Send reset link"]};
+let authMode = "login";
+function setAuth(mode){
+  authMode = mode; const [t,s,b] = AUTH[mode];
+  $("#authTitle").textContent = t; $("#authSub").textContent = s; $("#authSubmit").textContent = b;
+  $$("#authDlg [role=tab]").forEach(x => x.setAttribute("aria-selected", x.dataset.tab === mode));
+  $$("#authDlg [data-only]").forEach(el => el.hidden = !el.dataset.only.split(" ").includes(mode));
+  $("#authDlg .tabs").hidden = mode === "forgot";
+}
+function openAuth(mode, acct){ setAuth(mode); if(acct) $(`#authForm [value=${acct}]`).checked = true; authDlg.showModal(); }
+authDlg.addEventListener("click", e => {
+  if (e.target === authDlg || e.target.closest("[data-close]")) return authDlg.close();
+  const t = e.target.closest("[data-tab]"); if (t) setAuth(t.dataset.tab);
+});
+$("#authForm").addEventListener("submit", e => {
+  e.preventDefault(); const f = new FormData(e.target);
+  const email = (f.get("email")||"").trim();
+  if (!/^\S+@\S+\.\S+$/.test(email)) return toast("Please enter a valid email address");
+  if (authMode === "forgot"){ authDlg.close(); return toast("If that email has an account, a reset link is on its way"); }
+  if ((f.get("password")||"").length < 6) return toast("Password must be at least 6 characters");
+  const name = authMode === "signup" && f.get("name") ? f.get("name") : email.split("@")[0];
+  state.user = {name, email, type: authMode==="signup" ? f.get("acct") : "customer"};
+  authDlg.close(); e.target.reset(); renderUser();
+  toast(authMode==="signup" ? `Welcome to Cibo, ${name}!` : `Welcome back, ${name}!`);
+});
+function renderUser(){
+  const u = state.user;
+  $("#loginBtn").textContent = u ? "Logout" : "Login";
+  $("#loginBtn").dataset.auth = u ? "logout" : "login";
+  $("#signupBtn").hidden = !!u;
+  $("#meName").textContent = u ? u.name : "Guest";
+  $("#meEmail").textContent = u ? `${u.email} · ${u.type} account` : "Not signed in · preview profile";
+  $("#meAvatar").textContent = (u ? u.name : "G")[0].toUpperCase();
+}
+
+/* ---------- My Cibo ---------- */
+const meDlg = $("#meDlg"); let meTab = "active";
+function resRow(r){
+  const it = byId(r.id);
+  const right = r.status === "active"
+    ? `<span class="status">Active</span><br><button class="link-btn" data-cancel="${r.code}">Cancel</button>`
+    : `<span class="status ${r.status==="cancelled"?"out":""}">${r.status==="cancelled"?"Cancelled":"Collected"}</span>`;
+  return `<div class="res"><img src="${it.img}" alt=""><div><b>${r.qty} × ${esc(it.name)}</b><small>${esc(it.biz)} · ${r.when}</small><small>Code ${r.code}</small></div><div class="right">${right}</div></div>`;
+}
+function renderMe(){
+  $$("#meTabs button").forEach(b => b.setAttribute("aria-selected", b.dataset.me === meTab));
+  const P = $("#mePanel");
+  if (meTab === "active"){
+    const a = state.reservations.filter(r => r.status==="active");
+    P.innerHTML = a.length ? `<div class="res-list">${a.map(resRow).join("")}</div>` : `<div class="empty" style="padding:30px"><b>No active reservations</b>Find something delicious to rescue.<br><br><a class="btn btn-primary btn-sm" href="#explore" data-close>Explore food</a></div>`;
+  } else if (meTab === "history"){
+    const h = [...state.reservations.filter(r => r.status!=="active"), {code:"CB-7Q2K",id:3,qty:1,status:"collected",when:"Last Tuesday"},{code:"CB-M41D",id:102,qty:1,status:"collected",when:"Last week"}];
+    P.innerHTML = `<div class="res-list">${h.map(resRow).join("")}</div><p class="small-muted" style="margin-top:12px">Older entries are sample history.</p>`;
+  } else if (meTab === "saved"){
+    const s = ALL.filter(x => state.saved.has(x.id));
+    P.innerHTML = s.length ? `<div class="res-list">${s.map(it=>`<div class="res"><img src="${it.img}" alt=""><div><b>${esc(it.name)}</b><small>${esc(it.biz)} · ₹${it.price} · ${win(it)}</small></div><div class="right"><button class="btn btn-primary btn-sm" data-open="${it.id}">Reserve</button></div></div>`).join("")}</div>` : `<div class="empty" style="padding:30px"><b>No favourites yet</b>Tap the ♡ on any listing to save it.</div>`;
+  } else {
+    const row = (k,l) => `<label class="toggle-row">${l}<input type="checkbox" class="switch" data-pref="${k}" ${state.prefs[k]?"checked":""}></label>`;
+    P.innerHTML = `<form class="form" id="profileForm">
+      <label>Name<input name="name" value="${esc(state.user?.name||"")}" placeholder="Your name"></label>
+      <label>Email<input name="email" type="email" value="${esc(state.user?.email||"")}" placeholder="you@example.com"></label>
+      <label>Area<input name="area" placeholder="e.g. Campus, city centre"></label>
+      <button class="btn btn-primary btn-block" type="submit">Save profile</button>${state.user?`<button class="btn btn-light btn-block" type="button" data-auth="logout" data-close>Log out</button>`:""}</form>
+      <h3 style="color:var(--plum);font-size:15px;margin:22px 0 10px">Notification preferences</h3>
+      <div style="display:grid;gap:8px">${row("newNearby","New food near me")}${row("reminders","Pickup reminders")}${row("favs","Saved items back in stock")}${row("news","Cibo news & tips")}</div>`;
+  }
+}
+function openMe(tab){ meTab = tab || meTab; renderMe(); meDlg.showModal(); }
+meDlg.addEventListener("click", e => {
+  if (e.target === meDlg || e.target.closest("[data-close]")) return meDlg.close();
+  const t = e.target.closest("[data-me]"); if (t){ meTab = t.dataset.me; renderMe(); }
+  const c = e.target.closest("[data-cancel]");
+  if (c){ const r = state.reservations.find(x => x.code === c.dataset.cancel); r.status = "cancelled"; renderMe(); renderBadges(); toast(`Reservation ${r.code} cancelled`); }
+  const o = e.target.closest("[data-open]"); if (o){ meDlg.close(); openDetail(+o.dataset.open); }
+});
+meDlg.addEventListener("change", e => { const p = e.target.dataset.pref; if (p){ state.prefs[p] = e.target.checked; toast("Notification preferences updated"); } });
+meDlg.addEventListener("submit", e => {
+  e.preventDefault(); const f = new FormData(e.target);
+  const name = (f.get("name")||"").trim(), email = (f.get("email")||"").trim();
+  if (name || email) state.user = {...(state.user||{type:"customer"}), name: name || "Guest", email: email || "—"};
+  renderUser(); toast("Profile saved");
+});
+
+/* ---------- Notifications & badges ---------- */
+function renderNotifs(){
+  $("#notifList").innerHTML = state.notifications.slice(0,5).map(n => `<div class="notif-item"><i>${n.i}</i><div>${esc(n.t)}<small>${n.s}</small></div></div>`).join("");
+  $("#notifCount").textContent = state.unread; $("#notifCount").hidden = !state.unread;
+}
+function renderBadges(){ const n = state.reservations.filter(r => r.status==="active").length; $("#resCount").textContent = n; $("#resCount").hidden = !n; }
+$("#notifBtn").addEventListener("click", e => {
+  e.stopPropagation(); const p = $("#notifPanel"); p.hidden = !p.hidden;
+  $("#notifBtn").setAttribute("aria-expanded", !p.hidden);
+  if (!p.hidden){ state.unread = 0; renderNotifs(); }
+});
+document.addEventListener("click", e => { if (!e.target.closest(".notif-wrap")) { $("#notifPanel").hidden = true; $("#notifBtn").setAttribute("aria-expanded", false); } });
+
+/* ---------- Business dashboard preview ---------- */
+const BIZ = [{n:"Butter Croissant",p:"6–8pm",q:3},{n:"Artisan Bread",p:"7–9pm",q:2},{n:"Bakery Surprise Bag",p:"7–9pm",q:4},{n:"Cinnamon Rolls",p:"5–8pm",q:0}];
+function renderBiz(){
+  $("#bizRows").innerHTML = BIZ.map((b,i) => `<tr><td><b style="color:var(--plum)">${b.n}</b></td><td class="hide-xs">${b.p}</td>
+    <td><span class="stepper"><button data-b="${i}" data-d="-1" aria-label="Decrease ${b.n}">−</button><output>${b.q}</output><button data-b="${i}" data-d="1" aria-label="Increase ${b.n}">+</button></span></td>
+    <td><span class="status ${b.q?"":"out"}">${b.q?"Live":"Sold out"}</span></td></tr>`).join("");
+  $("#bizLive").textContent = BIZ.filter(b => b.q).length;
+}
+$("#bizRows").addEventListener("click", e => { const b = e.target.closest("[data-b]"); if (!b) return; const it = BIZ[+b.dataset.b]; it.q = Math.max(0, Math.min(20, it.q + +b.dataset.d)); renderBiz(); });
+
+/* ---------- Wiring ---------- */
+document.addEventListener("click", e => {
+  const o = e.target.closest("[data-open]"); if (o && !o.closest("dialog")) openDetail(+o.dataset.open);
+  const f = e.target.closest("[data-fav]");
+  if (f){ const id = +f.dataset.fav; state.saved.has(id) ? state.saved.delete(id) : state.saved.add(id); f.setAttribute("aria-pressed", state.saved.has(id)); toast(state.saved.has(id) ? "Saved to favourites" : "Removed from favourites"); }
+  const a = e.target.closest("[data-auth]");
+  if (a){ if (a.dataset.auth === "logout"){ state.user = null; renderUser(); toast("You've been logged out"); } else openAuth(a.dataset.auth, a.dataset.acct); }
+  const c = e.target.closest("#chips .chip, #categoryCards .category");
+  if (c){ state.cat = c.dataset.cat; renderListings(); if (c.classList.contains("category")) $("#explore").scrollIntoView(); }
+  if (e.target.closest("#resetFilters")){ Object.assign(state,{cat:"all",q:"",max:150,pickup:"any"}); $("#query").value=""; $("#maxPrice").value=150; $("#maxOut").textContent=150; $("#pickup").value="any"; renderListings(); }
+  if (e.target.closest("dialog [data-close]") && e.target.closest("a[href^='#']")) e.target.closest("dialog").close();
+});
+$("#myCiboBtn").addEventListener("click", () => openMe());
+$("#detailDlg").addEventListener("close", () => renderListings());
+$("#query").addEventListener("input", e => { state.q = e.target.value; renderListings(); });
+$("#maxPrice").addEventListener("input", e => { state.max = +e.target.value; $("#maxOut").textContent = e.target.value; renderListings(); });
+$("#pickup").addEventListener("change", e => { state.pickup = e.target.value; renderListings(); });
+$("#sort").addEventListener("change", e => { state.sort = e.target.value; renderListings(); });
+$("#heroSearch").addEventListener("submit", e => {
+  e.preventDefault(); state.q = $("#heroQuery").value; state.cat = $("#heroCat").value; $("#query").value = state.q;
+  renderListings(); $("#explore").scrollIntoView();
+});
+
+/* Count-up for impact stats */
+const io = new IntersectionObserver(es => es.forEach(en => {
+  if (!en.isIntersecting) return; io.unobserve(en.target);
+  const el = en.target, to = +el.dataset.count, dec = to % 1 ? 1 : 0, suf = el.dataset.suffix || "", t0 = performance.now();
+  const tick = t => { const p = Math.min(1,(t-t0)/1200), v = to*(1-Math.pow(1-p,3)); el.textContent = v.toLocaleString("en-IN",{minimumFractionDigits:dec,maximumFractionDigits:dec}) + suf; if (p<1) requestAnimationFrame(tick); };
+  requestAnimationFrame(tick);
+}), {threshold:.4});
+$$("[data-count]").forEach(el => io.observe(el));
+
+renderListings(); renderBags(); renderBiz(); renderNotifs(); renderBadges(); renderUser();
+</script>
+</body>
+</html>
